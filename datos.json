@@ -1,0 +1,65 @@
+{
+  "clientes": [
+    {
+      "id": "c1",
+      "nombre": "Maria Lopez",
+      "paisHabitual": "Mexico",
+      "promedioHistorico": 3000,
+      "historialNocturno": true
+    },
+    {
+      "id": "c2",
+      "nombre": "Carlos Ruiz",
+      "paisHabitual": "Argentina",
+      "promedioHistorico": 1500,
+      "historialNocturno": false
+    },
+    {
+      "id": "c3",
+      "nombre": "Ana Torres",
+      "paisHabitual": "Mexico",
+      "promedioHistorico": 8000,
+      "historialNocturno": false
+    }
+  ],
+  "tarjetas": [
+    {
+      "numero": "4111-1111-1111-1111",
+      "clienteId": "c1"
+    },
+    {
+      "numero": "5111-2222-3333-4444",
+      "clienteId": "c2"
+    },
+    {
+      "numero": "4000-0000-0000-0002",
+      "clienteId": "c3"
+    }
+  ],
+  "comercios": [
+    {
+      "id": "m1",
+      "nombre": "Cafe Central",
+      "categoria": "alimentos",
+      "altoRiesgo": false
+    },
+    {
+      "id": "m2",
+      "nombre": "CambioMax Casa de Cambio",
+      "categoria": "casas de cambio",
+      "altoRiesgo": true
+    },
+    {
+      "id": "m3",
+      "nombre": "Casino Online Royal",
+      "categoria": "casinos en linea",
+      "altoRiesgo": true
+    },
+    {
+      "id": "m4",
+      "nombre": "Electronica Gama",
+      "categoria": "electronica",
+      "altoRiesgo": false
+    }
+  ]
+}

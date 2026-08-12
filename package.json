@@ -1,0 +1,10 @@
+{
+  "name": "sistema-deteccion-fraude",
+  "version": "1.0.0",
+  "description": "Sistema tradicional (Node.js) de deteccion de fraude en transacciones con reglas de negocio IF/ELSE",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

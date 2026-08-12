@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Deteccion de Fraude</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Sistema de Deteccion de Fraude</h1>
+    <p>Transacciones evaluadas con reglas de negocio IF/ELSE en el servidor Node.js</p>
+  </header>
+
+  <main>
+    <section class="columna-izquierda">
+      <div class="panel">
+        <h2>Registrar transaccion</h2>
+        <form id="formulario">
+          <label>Tarjeta
+            <select id="tarjeta" required></select>
+          </label>
+          <label>Monto (USD)
+            <input type="number" id="monto" min="0" step="0.01" required>
+          </label>
+          <label>Pais de la transaccion
+            <select id="pais" required></select>
+          </label>
+          <label>Hora
+            <input type="time" id="hora" value="14:00" required>
+          </label>
+          <label>Comercio
+            <select id="comercio" required></select>
+          </label>
+          <div class="botones">
+            <button type="submit" class="principal">Registrar transaccion</button>
+            <button type="button" id="simularRafaga" class="secundario">Simular rafaga (bloqueo)</button>
+          </div>
+        </form>
+        <p class="pista">OTP de demostracion: <strong id="demoOtp">-</strong></p>
+      </div>
+
+      <div class="panel" id="panelResultado" hidden>
+        <h2>Resultado de la evaluacion</h2>
+        <div id="resultado"></div>
+      </div>
+    </section>
+
+    <section class="columna-derecha">
+      <div class="panel">
+        <h2>Estado de tarjetas</h2>
+        <div id="tarjetas"></div>
+      </div>
+      <div class="panel">
+        <h2>Bitacora de transacciones</h2>
+        <div id="bitacora"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modalOtp" hidden>
+    <div class="modal-contenido">
+      <h3>Verificacion adicional (OTP)</h3>
+      <p>El comercio es de categoria de alto riesgo y el monto supera el promedio historico del cliente.</p>
+      <p class="pista">Ingresa el codigo OTP de demostracion</p>
+      <input type="text" id="otpInput" maxlength="6" placeholder="Codigo de 6 digitos">
+      <div class="botones">
+        <button id="confirmarOtp" class="principal">Verificar</button>
+        <button id="cancelarOtp" class="secundario">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>Reglas de negocio evaluadas en el servidor (Node.js, sin dependencias).</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
